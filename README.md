@@ -7,6 +7,7 @@ Saans is a mobile-first PWA (and 2-column desktop dashboard) powered by Google G
 
 ## Architecture
 
+
 ```mermaid
 flowchart LR
   Client["Next.js App Router PWA<br/>(Mobile Tabs & Desktop 2-Col)"] -->|"GET /api/air"| AirRoute["/api/air<br/>(10m Cache + Backoff + Fixtures)"]
